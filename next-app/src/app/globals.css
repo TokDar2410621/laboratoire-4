@@ -1,0 +1,145 @@
+/* Palette: https://colorhunt.co/palette/222831393e4600adb5eeeeee */
+:root {
+  --dark-blue: #222831;
+  --dark-gray: #393e46;
+  --primary: #00adb5;
+  --primary-dark: #008e94;
+  --light-gray: #eeeeee;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: var(--dark-blue);
+  color: var(--light-gray);
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: "Lora", serif;
+}
+
+.bg-light {
+  background-color: var(--dark-blue) !important;
+}
+
+header,
+footer {
+  background-color: var(--dark-gray) !important;
+  border-color: var(--primary) !important;
+}
+
+header .nav-link,
+header .navbar-brand,
+header p,
+header a,
+header i,
+footer .nav-link,
+footer .navbar-brand,
+footer p,
+footer a,
+footer i {
+  color: var(--light-gray) !important;
+}
+
+header .nav-link:hover,
+footer .nav-link:hover {
+  color: var(--primary) !important;
+}
+
+.navbar-toggler {
+  border-color: var(--dark-gray) !important;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.card {
+  background-color: var(--dark-gray);
+  border-color: var(--dark-gray) !important;
+}
+
+.card-header {
+  background-color: var(--primary);
+}
+
+.card-body {
+  background-color: var(--dark-gray);
+}
+
+.card-title,
+.card-text {
+  color: var(--light-gray);
+}
+
+.card a.stretched-link {
+  color: var(--primary);
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+  background-color: var(--dark-gray) !important;
+  border-color: var(--light-gray) !important;
+  color: var(--light-gray) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(0, 173, 181, 0.25);
+}
+
+.form-control::placeholder,
+textarea::placeholder {
+  color: rgba(238, 238, 238, 0.5) !important;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--dark-blue);
+  font-weight: 700;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+  color: var(--dark-blue) !important;
+}
+
+h1.display-4,
+h1.display-5 {
+  color: var(--light-gray);
+}
+
+.comments-list .d-flex {
+  border-bottom: 1px solid var(--dark-gray);
+  padding-bottom: 1rem;
+}
+
+.comments-list i {
+  color: var(--primary) !important;
+}
+
+form.border {
+  border-color: var(--dark-gray) !important;
+  background-color: var(--dark-gray);
+}
+
+.form-label,
+.fw-bold,
+label {
+  color: var(--light-gray);
+}
+
+select option {
+  background-color: var(--dark-gray);
+  color: var(--light-gray);
+}
+
+.modal-content {
+  background-color: var(--dark-gray);
+  color: var(--light-gray);
+}
